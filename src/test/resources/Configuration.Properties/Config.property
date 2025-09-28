@@ -1,0 +1,11 @@
+# Browser to use
+browser=chrome
+
+# Wait time
+implicitWait=10
+
+# Hotel Booking URL
+hotelUrl=https://webapps.tekstac.com/TicketBooking/HotelBooking.html
+
+# Ticket Booking URL
+ticketUrl=https://webapps.tekstac.com/TicketBooking/TicketBookingForm.html
